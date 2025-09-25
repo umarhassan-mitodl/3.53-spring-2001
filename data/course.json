@@ -1,0 +1,62 @@
+{
+  "term": "Spring",
+  "year": "2001",
+  "level": [
+    "Graduate"
+  ],
+  "topics": [
+    [
+      "Energy",
+      "Electricity"
+    ],
+    [
+      "Energy",
+      "Fuel Cells"
+    ],
+    [
+      "Engineering",
+      "Materials Science and Engineering"
+    ],
+    [
+      "Science",
+      "Physics",
+      "Electromagnetism"
+    ],
+    [
+      "Engineering",
+      "Chemical Engineering"
+    ]
+  ],
+  "legacy_uid": "1a3a0ecf-8817-e33d-c39c-d7929fa42b26",
+  "instructors": {
+    "content": [
+      "108e5af4-7d18-f6b8-177d-10ad2b482cef"
+    ],
+    "website": "ocw-www"
+  },
+  "course_image": {
+    "content": "e7877062-659a-faa1-5096-5141f24f9e4b",
+    "website": "3-53-electrochemical-processing-of-materials-spring-2001"
+  },
+  "course_title": "Electrochemical Processing of Materials",
+  "hide_download": true,
+  "course_description": "This course covers a variety of topics concerning superconducting magnets, including thermodynamic and transport properties of aqueous and nonaqueous electrolytes, the electrode/electrolyte interface, and the kinetics of electrode processes. It also covers electrochemical characterization with regards to d.c. techniques (controlled potential, controlled current) and\u00a0a.c. techniques (voltametry and impedance spectroscopy). Applications of the following will also be discussed: electrowinning, electrorefining, electroplating, and electrosynthesis, as well as electrochemical power sources (batteries and fuel cells).\n",
+  "department_numbers": [
+    "3"
+  ],
+  "extra_course_numbers": "",
+  "primary_course_number": "3.53",
+  "course_image_thumbnail": {
+    "content": "2eba66cd-3b9f-23bd-056b-a5063f13f6c4",
+    "website": "3-53-electrochemical-processing-of-materials-spring-2001"
+  },
+  "hide_download_original": true,
+  "learning_resource_types": [
+    "Problem Sets with Solutions",
+    "Exams with Solutions"
+  ],
+  "site_uid": "a4bcdc36-3d0f-4ddf-9bbd-cad4eec7eb01",
+  "site_short_id": "3.53-spring-2001",
+  "site_url_path": "courses/3-53-electrochemical-processing-of-materials-spring-2001",
+  "title": "Course Metadata"
+}
